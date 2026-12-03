@@ -1,0 +1,127 @@
+/* ==========================================================================
+   ONE Innovation Hub (ONEIH) — Custom Conventional Stylesheet
+   Pairs with Tailwind CSS utility classes in index.html
+   ========================================================================== */
+
+:root {
+  --bg-obsidian: #070c18;
+  --bg-surface: #0d172a;
+  --accent-blue: #2563eb;
+  --accent-sky: #38bdf8;
+  --accent-cyan: #22d3ee;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+/* Subtle grid pattern for hero section */
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+/* Soft ambient background glows */
+.ambient-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(110px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-orb--blue {
+  top: -80px;
+  left: -100px;
+  width: 360px;
+  height: 360px;
+  background: rgba(37, 99, 235, 0.28);
+}
+
+.ambient-orb--cyan {
+  right: -80px;
+  bottom: -60px;
+  width: 340px;
+  height: 340px;
+  background: rgba(34, 211, 238, 0.18);
+}
+
+/* Gradient headline highlight */
+.text-gradient {
+  background: linear-gradient(120deg, #60a5fa 0%, #38bdf8 50%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Primary CTA button styling */
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb 0%, #0284c7 100%);
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -5px rgba(56, 189, 248, 0.45);
+  filter: brightness(1.06);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Frosted glass highlight panel */
+.glass-panel {
+  background: linear-gradient(160deg, rgba(15, 23, 42, 0.9) 0%, rgba(7, 12, 24, 0.94) 100%);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(14px);
+}
+
+/* Feature cards */
+.feature-card {
+  background: rgba(13, 23, 42, 0.72);
+  border: 1px solid var(--border-subtle);
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.35);
+  background: rgba(15, 28, 52, 0.9);
+}
+
+/* Startup preview card elevation & hover polish */
+.preview-card {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.preview-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.35);
+  box-shadow: 0 22px 45px -15px rgba(2, 6, 23, 0.85);
+}
+
+.preview-viewport iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070c18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

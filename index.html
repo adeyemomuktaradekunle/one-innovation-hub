@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONE Innovation Hub (ONEIH) — Offa, Kwara State</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#070c18',
+              navy: '#0d172a',
+              accent: '#2563eb',
+              glow: '#38bdf8',
+              gold: '#f59e0b',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Conventional CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-brand-dark text-slate-100 antialiased selection:bg-blue-500/30 selection:text-sky-200">
+
+  <!-- Top Announcement Bar -->
+  <div class="border-b border-white/10 bg-gradient-to-r from-blue-950/90 via-slate-900 to-blue-950/90 text-xs sm:text-sm">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2.5 sm:px-6 lg:px-8">
+      <p class="text-slate-300">
+        <span class="mr-2 inline-block h-2 w-2 rounded-full bg-emerald-400"></span>
+        Admissions &amp; TVET Cohort Enrollment Open in <strong class="text-white">Offa, Kwara State</strong>
+      </p>
+      <a
+        href="https://bit.ly/3vjTN6v"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="font-semibold text-sky-400 hover:text-sky-300 transition"
+      >
+        Register Now &rarr;
+      </a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-brand-dark/85 backdrop-blur-xl">
+    <div class="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-black-600 to-cyan-400 font-display text-lg font-extrabold text-white shadow-lg shadow-black-600/25">
+          <img src="OneLogoWhite.png" alt="">
+        </div>
+       
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#programs" class="hover:text-white transition">Programs</a>
+        <a href="#startups" class="hover:text-white transition">Startup Previews</a>
+        <a href="#location" class="hover:text-white transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a
+          href="https://bit.ly/3vjTN6v"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary inline-flex items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold text-white"
+        >
+          Register Now
+        </a>
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 md:hidden"
+        >
+          <svg id="menuIconOpen" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-brand-navy px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-3 text-sm font-medium text-slate-300">
+        <a href="#about" class="mobile-nav-link py-1.5 hover:text-white">About ONEIH</a>
+        <a href="#programs" class="mobile-nav-link py-1.5 hover:text-white">Training &amp; Workspace</a>
+        <a href="#startups" class="mobile-nav-link py-1.5 hover:text-white">Startup Previews</a>
+        <a href="#location" class="mobile-nav-link py-1.5 hover:text-white">Location &amp; Contact</a>
+        <a
+          href="https://bit.ly/3vjTN6v"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary mt-2 inline-flex items-center justify-center rounded-xl px-4 py-3 text-center text-sm font-semibold text-white"
+        >
+          Register Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-grid relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28">
+      <div class="ambient-orb ambient-orb--blue"></div>
+      <div class="ambient-orb ambient-orb--cyan"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full border border-sky-400/25 bg-sky-400/10 px-3.5 py-1.5 text-xs font-semibold text-sky-300">
+              <span>Innovation &amp; Digital Talent Hub</span>
+              <span class="text-slate-500">•</span>
+              <span>Offa, Kwara State</span>
+            </div>
+
+            <h1 class="mt-6 font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.08]">
+              Where Builders, Founders &amp; Tech Talent <span class="text-gradient">Scale in Offa</span>
+            </h1>
+
+            <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              ONE Innovation Hub (ONEIH) equips aspiring developers, creatives, and early-stage ventures
+              with practical digital skills, collaborative workspace infrastructure, and real-world startup
+              exposure right here in Offa.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <a
+                href="https://bit.ly/3vjTN6v"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm sm:text-base font-bold text-white"
+              >
+                <span>Register Now</span>
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+
+              <a
+                href="#startups"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm sm:text-base font-semibold text-slate-200 hover:bg-white/10 transition"
+              >
+                <span>View Startup Previews</span>
+              </a>
+            </div>
+
+            <!-- Quick Trust Strip -->
+            <div class="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-8 max-w-xl">
+              <div>
+                <p class="font-display text-2xl font-extrabold text-white sm:text-3xl">Hands-On</p>
+                <p class="mt-1 text-xs text-slate-400">Practical &amp; TVET-driven learning</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl font-extrabold text-sky-400 sm:text-3xl">Co-Work</p>
+                <p class="mt-1 text-xs text-slate-400">Focused environment in Offa</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl font-extrabold text-white sm:text-3xl">2+ Ventures</p>
+                <p class="mt-1 text-xs text-slate-400">Live startup landings below</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Highlight Card -->
+          <div class="lg:col-span-5">
+            <div class="glass-panel rounded-2xl p-6 sm:p-8 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Hub Overview</span>
+                  <h2 class="mt-1 font-display text-xl font-bold text-white">ONEIH Offa Ecosystem</h2>
+                </div>
+                <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300 border border-emerald-400/25">
+                  Active
+                </span>
+              </div>
+
+              <ul class="mt-5 space-y-4 text-sm text-slate-300">
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-sky-300">✓</span>
+                  <div>
+                    <strong class="text-white">Structured Tech &amp; Digital Training:</strong> Beginner-friendly mentorship, coding practice, and career readiness.
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-sky-300">✓</span>
+                  <div>
+                    <strong class="text-white">Product &amp; Startup Incubation:</strong> Building and showcasing real web platforms emerging from our community.
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-sky-300">✓</span>
+                  <div>
+                    <strong class="text-white">Accessible Offa Location:</strong> Conveniently situated along Ojoku Road, Offa, Kwara State.
+                  </div>
+                </li>
+              </ul>
+
+              <div class="mt-6 rounded-xl border border-white/10 bg-slate-950/70 p-4">
+                <p class="text-xs text-slate-400">Ready to join a cohort or book a spot?</p>
+                <a
+                  href="https://bit.ly/3vjTN6v"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-3 flex w-full items-center justify-center rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-slate-950 hover:bg-sky-100 transition"
+                >
+                  Register Now on Portal
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Programs Section -->
+    <section id="about" class="border-t border-white/10 bg-brand-navy/60 py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-400">About ONE Innovation Hub</span>
+          <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Built to Turn Local Potential Into Real Digital Impact
+          </h2>
+          <p class="mt-4 text-base text-slate-300 leading-relaxed">
+            Inspired by <a href="https://www.oneinnovationhub.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline underline-offset-4 hover:text-sky-300">ONE Innovation Hub</a> in Offa, this experience brings together hub highlights, core tracks, and live landing page previews of our startups in one clean view.
+          </p>
+        </div>
+
+        <div id="programs" class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="feature-card rounded-2xl p-6">
+            <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-sky-400 font-display font-bold">
+              01
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">Web &amp; Software Tracks</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Practical training in modern web fundamentals, responsive interfaces, problem-solving, and guided portfolio building.
+            </p>
+          </article>
+
+          <article class="feature-card rounded-2xl p-6">
+            <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-300 font-display font-bold">
+              02
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">Workspace &amp; Mentorship</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              A collaborative hub atmosphere in Offa where learners and creators stay consistent, peer-review work, and ship projects.
+            </p>
+          </article>
+
+          <article class="feature-card rounded-2xl p-6">
+            <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-500/15 text-amber-300 font-display font-bold">
+              03
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">Startup &amp; Venture Showcase</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Highlighting digital products and brands built within our ecosystem—inspect live landing pages directly below.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWO STARTUP LANDING PAGE PREVIEW SECTIONS -->
+    <section id="startups" class="border-t border-white/10 bg-brand-dark py-22 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Live Startup Previews</span>
+            <h2 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Explore Our Startup Landing Pages
+            </h2>
+            <p class="mt-3 text-base text-slate-300">
+              Preview the landing pages of <strong class="text-white">ONELS</strong> and <strong class="text-white">Kingswitch Technologies</strong> directly inside each browser frame below, or expand either preview for a closer look.
+            </p>
+          </div>
+
+          <a
+            href="https://bit.ly/3vjTN6v"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary inline-flex shrink-0 items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold text-white"
+          >
+            Register Now &rarr;
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+          <!-- Startup Preview 1: ONELS -->
+          <div class="preview-card flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-brand-navy shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-slate-900/90 px-4 py-3">
+              <div class="flex items-center gap-2">
+                <span class="h-3 w-3 rounded-full bg-rose-500/80"></span>
+                <span class="h-3 w-3 rounded-full bg-amber-400/80"></span>
+                <span class="h-3 w-3 rounded-full bg-emerald-400/80"></span>
+                <span class="ml-2 font-display text-sm font-bold text-white">Startup 01: ONELS</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-frame-id="frame-onels"
+                  class="reload-frame-btn rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-300 hover:bg-white/10 hover:text-white transition"
+                  title="Reload Preview"
+                >
+                  Reload
+                </button>
+                <button
+                  type="button"
+                  data-modal-title="ONELS — Landing Page Preview"
+                  data-modal-url="https://onels.netlify.app/"
+                  class="expand-preview-btn rounded-lg border border-sky-400/30 bg-sky-500/10 px-2.5 py-1 text-xs font-semibold text-sky-300 hover:bg-sky-500/20 transition"
+                >
+                  Expand
+                </button>
+                <a
+                  href="https://onels.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-lg bg-blue-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-blue-500 transition"
+                >
+                  Open Site ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="url-bar flex items-center gap-2 border-b border-white/5 bg-slate-950/70 px-4 py-2 text-xs text-slate-400">
+              <span class="truncate font-mono">https://onels.netlify.app/</span>
+            </div>
+
+            <div class="preview-viewport relative h-[430px] w-full bg-white">
+              <iframe
+                id="frame-onels"
+                src="https://onels.netlify.app/"
+                title="ONELS Startup Landing Page Preview"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                class="h-full w-full border-0"
+              ></iframe>
+
+              <!-- Fallback card shown if the site blocks iframe embedding -->
+              <div class="iframe-fallback hidden absolute inset-0 flex-col items-center justify-center bg-slate-900 p-6 text-center">
+                <p class="font-display text-lg font-bold text-white">ONELS Landing Page</p>
+                <p class="mt-2 max-w-sm text-xs sm:text-sm text-slate-300">
+                  This website restricts embedded frame display in some browsers. Launch it directly in a new tab to view the full landing page.
+                </p>
+                <a
+                  href="https://onels.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-blue-500 transition"
+                >
+                  Visit https://onels.netlify.app/ ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="border-t border-white/10 bg-slate-900/60 px-5 py-3.5 text-xs text-slate-300 flex items-center justify-between">
+              <span>Landing Page Preview • ONELS</span>
+              <span class="text-sky-400 font-medium">Netlify Hosted</span>
+            </div>
+          </div>
+
+          <!-- Startup Preview 2: Kingswitch Technologies -->
+          <div class="preview-card flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-brand-navy shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-slate-900/90 px-4 py-3">
+              <div class="flex items-center gap-2">
+                <span class="h-3 w-3 rounded-full bg-rose-500/80"></span>
+                <span class="h-3 w-3 rounded-full bg-amber-400/80"></span>
+                <span class="h-3 w-3 rounded-full bg-emerald-400/80"></span>
+                <span class="ml-2 font-display text-sm font-bold text-white">Startup 02: Kingswitch Technologies</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-frame-id="frame-kingswitch"
+                  class="reload-frame-btn rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-300 hover:bg-white/10 hover:text-white transition"
+                  title="Reload Preview"
+                >
+                  Reload
+                </button>
+                <button
+                  type="button"
+                  data-modal-title="Kingswitch Technologies — Landing Page Preview"
+                  data-modal-url="https://kingswitchtechnologies.vercel.app/"
+                  class="expand-preview-btn rounded-lg border border-sky-400/30 bg-sky-500/10 px-2.5 py-1 text-xs font-semibold text-sky-300 hover:bg-sky-500/20 transition"
+                >
+                  Expand
+                </button>
+                <a
+                  href="https://kingswitchtechnologies.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-lg bg-blue-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-blue-500 transition"
+                >
+                  Open Site ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="url-bar flex items-center gap-2 border-b border-white/5 bg-slate-950/70 px-4 py-2 text-xs text-slate-400">
+              <span class="truncate font-mono">https://kingswitchtechnologies.vercel.app/</span>
+            </div>
+
+            <div class="preview-viewport relative h-[430px] w-full bg-white">
+              <iframe
+                id="frame-kingswitch"
+                src="https://kingswitchtechnologies.vercel.app/"
+                title="Kingswitch Technologies Startup Landing Page Preview"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                class="h-full w-full border-0"
+              ></iframe>
+
+              <!-- Fallback card shown if the site blocks iframe embedding -->
+              <div class="iframe-fallback hidden absolute inset-0 flex-col items-center justify-center bg-slate-900 p-6 text-center">
+                <p class="font-display text-lg font-bold text-white">Kingswitch Technologies Landing Page</p>
+                <p class="mt-2 max-w-sm text-xs sm:text-sm text-slate-300">
+                  This website restricts embedded frame display in some browsers. Launch it directly in a new tab to view the full landing page.
+                </p>
+                <a
+                  href="https://kingswitchtechnologies.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-blue-500 transition"
+                >
+                  Visit https://kingswitchtechnologies.vercel.app/ ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="border-t border-white/10 bg-slate-900/60 px-5 py-3.5 text-xs text-slate-300 flex items-center justify-between">
+              <span>Landing Page Preview • Kingswitch Technologies</span>
+              <span class="text-emerald-400 font-medium">Vercel Hosted</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action Banner -->
+    <section class="border-t border-white/10 bg-gradient-to-br from-blue-950/70 via-brand-navy to-slate-950 py-16">
+      <div class="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Join ONEIH Offa</span>
+        <h2 class="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">
+          Start Your Journey at ONE Innovation Hub
+        </h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm sm:text-base text-slate-300">
+          Whether you are stepping into tech for the first time, honing practical skills, or connecting with builders in Offa, submit your registration today.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href="https://bit.ly/3vjTN6v"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary inline-flex items-center gap-2 rounded-xl px-7 py-3.5 text-sm sm:text-base font-bold text-white"
+          >
+            Register Now
+          </a>
+          <a
+            href="https://www.oneinnovationhub.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm sm:text-base font-semibold text-slate-200 hover:bg-white/10 transition"
+          >
+            Official Hub Website ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="location" class="border-t border-white/10 bg-slate-950 py-12 text-sm text-slate-400">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <p class="font-display text-base font-extrabold text-white">ONE INNOVATION HUB (ONEIH)</p>
+          <p class="mt-2 leading-relaxed">
+            Offa, Kwara State, Nigeria — fostering digital skills, innovation, and startup growth.
+          </p>
+        </div>
+
+        <div>
+          <p class="font-semibold text-white">Quick Links</p>
+          <ul class="mt-2.5 space-y-2">
+            <li>
+              <a href="https://bit.ly/3vjTN6v" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
+                Register Now (Application Link)
+              </a>
+            </li>
+            <li>
+              <a href="https://www.oneinnovationhub.com/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
+                oneinnovationhub.com
+              </a>
+            </li>
+            <li>
+              <a href="https://onels.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
+                ONELS Startup
+              </a>
+            </li>
+            <li>
+              <a href="https://kingswitchtechnologies.vercel.app/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
+                Kingswitch Technologies
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-semibold text-white">Location</p>
+          <p class="mt-2.5 leading-relaxed">
+            Along Ojoku Road, Offa, Kwara State, Nigeria.
+          </p>
+          <a
+            href="https://bit.ly/3vjTN6v"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 inline-flex items-center rounded-lg border border-sky-400/30 bg-sky-500/10 px-4 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-500/20 transition"
+          >
+            Register Now &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs sm:flex-row">
+        <p>&copy; <span id="year"></span> ONE Innovation Hub (ONEIH), Offa. All rights reserved.</p>
+        <p>Built for ONEIH Offa &amp; Startup Showcase</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Preview Modal -->
+  <div
+    id="previewModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-3 sm:p-6 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="flex h-[88vh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-brand-navy shadow-2xl">
+      <div class="flex items-center justify-between gap-4 border-b border-white/10 bg-slate-900 px-4 py-3">
+        <h3 id="modalTitle" class="truncate font-display text-sm sm:text-base font-bold text-white">
+          Startup Preview
+        </h3>
+        <div class="flex items-center gap-2">
+          <a
+            id="modalExternalLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-500 transition"
+          >
+            Open in New Tab ↗
+          </a>
+          <button
+            id="closeModalBtn"
+            type="button"
+            class="rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-white/15 transition"
+          >
+            Close ✕
+          </button>
+        </div>
+      </div>
+      <div class="relative flex-1 bg-white">
+        <iframe
+          id="modalIframe"
+          src=""
+          title="Expanded Startup Preview"
+          class="h-full w-full border-0"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightweight UI Script -->
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', isOpen);
+      menuIconOpen.classList.toggle('hidden', !isOpen);
+      menuIconClose.classList.toggle('hidden', isOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Reload individual startup iframe
+    document.querySelectorAll('.reload-frame-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const frame = document.getElementById(btn.dataset.frameId);
+        if (frame) {
+          const currentSrc = frame.src;
+          frame.src = '';
+          requestAnimationFrame(() => {
+            frame.src = currentSrc;
+          });
+        }
+      });
+    });
+
+    // Modal preview controls
+    const previewModal = document.getElementById('previewModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalIframe = document.getElementById('modalIframe');
+    const modalExternalLink = document.getElementById('modalExternalLink');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    document.querySelectorAll('.expand-preview-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        modalTitle.textContent = btn.dataset.modalTitle;
+        modalIframe.src = btn.dataset.modalUrl;
+        modalExternalLink.href = btn.dataset.modalUrl;
+        previewModal.classList.remove('hidden');
+        previewModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closePreviewModal() {
+      previewModal.classList.add('hidden');
+      previewModal.classList.remove('flex');
+      modalIframe.src = '';
+      document.body.style.overflow = '';
+    }
+
+    closeModalBtn.addEventListener('click', closePreviewModal);
+    previewModal.addEventListener('click', (e) => {
+      if (e.target === previewModal) closePreviewModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !previewModal.classList.contains('hidden')) {
+        closePreviewModal();
+      }
+    });
+  </script>
+</body>
+</html>
